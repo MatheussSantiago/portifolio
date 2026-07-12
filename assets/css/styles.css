@@ -105,6 +105,49 @@ button:focus-visible {
   color: var(--text);
 }
 
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.language-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-muted);
+}
+
+.language-option {
+  min-width: 2.35rem;
+  min-height: 2rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0;
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.language-option:hover {
+  color: var(--text);
+}
+
+.language-option.is-active {
+  background: var(--dark);
+  color: #ffffff;
+  box-shadow: 0 8px 22px -16px rgba(15, 23, 42, 0.8);
+}
+
 .header-contact,
 .button {
   display: inline-flex;
@@ -685,8 +728,17 @@ button:focus-visible {
     display: none;
   }
 
+  .navbar {
+    gap: 0.75rem;
+  }
+
   .menu-toggle {
     display: inline-block;
+    flex: 0 0 auto;
+  }
+
+  .brand {
+    flex: 1 1 auto;
   }
 
   .nav-menu {
@@ -722,6 +774,10 @@ button:focus-visible {
     background: var(--surface-muted);
   }
 
+  .nav-actions {
+    flex: 0 0 auto;
+  }
+
   .hero-grid,
   .two-columns,
   .goals-grid {
@@ -741,6 +797,20 @@ button:focus-visible {
 @media (max-width: 640px) {
   .container {
     width: min(100% - 1.25rem, 1180px);
+  }
+
+  .brand {
+    max-width: 9.5rem;
+  }
+
+  .language-switcher {
+    padding: 0.2rem;
+  }
+
+  .language-option {
+    min-width: 2.05rem;
+    min-height: 1.85rem;
+    font-size: 0.72rem;
   }
 
   .hero-grid {
@@ -775,5 +845,4 @@ button:focus-visible {
     text-align: center;
   }
 }
-
 

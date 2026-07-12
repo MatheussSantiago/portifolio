@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
+      data-i18n-content="meta.description"
       content="Portfólio de Matheus Santiago, estudante de Ciência da Computação e desenvolvedor em formação."
     />
     <link rel="stylesheet" href="./assets/css/styles.css" />
@@ -12,8 +13,29 @@
   </head>
   <body>
     <header class="site-header">
-      <nav class="navbar container" aria-label="Navegação principal">
-        <a class="brand" href="#inicio" aria-label="Ir para o início">Matheus Santiago</a>
+      <nav class="navbar container" aria-label="Navegação principal" data-i18n-aria-label="nav.label">
+        <a class="brand" href="#inicio" aria-label="Ir para o início" data-i18n-aria-label="brand.aria">Matheus Santiago</a>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="#sobre" data-i18n="nav.about">Sobre</a>
+          <a href="#tecnologias" data-i18n="nav.technologies">Tecnologias</a>
+          <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+          <a href="#formacao" data-i18n="nav.education">Formação</a>
+          <a href="#contato" data-i18n="nav.contact">Contato</a>
+        </div>
+
+        <div class="nav-actions">
+          <div class="language-switcher" aria-label="Escolher idioma" data-i18n-aria-label="language.label">
+            <button class="language-option is-active" type="button" data-language="pt" aria-pressed="true">
+              PT
+            </button>
+            <button class="language-option" type="button" data-language="en" aria-pressed="false">
+              EN
+            </button>
+          </div>
+
+          <a class="header-contact" href="#contato" data-i18n="nav.contactButton">Falar comigo</a>
+        </div>
 
         <button
           class="menu-toggle"
@@ -26,16 +48,6 @@
           <span></span>
           <span></span>
         </button>
-
-        <div class="nav-menu" id="nav-menu">
-          <a href="#sobre">Sobre</a>
-          <a href="#tecnologias">Tecnologias</a>
-          <a href="#projetos">Projetos</a>
-          <a href="#formacao">Formação</a>
-          <a href="#contato">Contato</a>
-        </div>
-
-        <a class="header-contact" href="#contato">Falar comigo</a>
       </nav>
     </header>
 
@@ -43,27 +55,27 @@
       <section class="hero" id="inicio">
         <div class="hero-grid container">
           <div class="hero-content reveal">
-            <p class="eyebrow">Estudante de Ciência da Computação na UNIFAVIP Wyden</p>
+            <p class="eyebrow" data-i18n="hero.eyebrow">Estudante de Ciência da Computação na UNIFAVIP Wyden</p>
             <h1>Matheus Santiago</h1>
-            <p class="hero-role">Desenvolvedor em formação</p>
-            <p class="hero-text">
+            <p class="hero-role" data-i18n="hero.role">Desenvolvedor em formação</p>
+            <p class="hero-text" data-i18n="hero.text">
               Em transição para a área de tecnologia, construindo uma base sólida em
               desenvolvimento web com HTML, CSS, JavaScript, React, Node.js e fundamentos
               para uma carreira internacional.
             </p>
 
-            <div class="hero-actions" aria-label="Links principais">
+            <div class="hero-actions" aria-label="Links principais" data-i18n-aria-label="hero.actionsAria">
               <a class="button button-primary" href="https://github.com/MatheussSantiago" target="_blank" rel="noreferrer">
                 GitHub
               </a>
               <a class="button button-outline-dark" href="https://www.linkedin.com/in/matheus-santiago-652124321/" target="_blank" rel="noreferrer">
                 LinkedIn
               </a>
-              <a class="button button-outline-dark" href="#projetos">Ver projetos</a>
+              <a class="button button-outline-dark" href="#projetos" data-i18n="hero.projectsButton">Ver projetos</a>
             </div>
           </div>
 
-          <div class="hero-panel reveal" aria-label="Resumo profissional">
+          <div class="hero-panel reveal" aria-label="Resumo profissional" data-i18n-aria-label="hero.panelAria">
             <div class="browser-card">
               <div class="browser-dots" aria-hidden="true">
                 <span></span>
@@ -71,9 +83,9 @@
                 <span></span>
               </div>
               <div class="code-card">
-                <p class="card-label">foco atual</p>
-                <h2>Frontend + fundamentos</h2>
-                <p>Estudo consistente, projetos práticos e evolução para a primeira oportunidade em tecnologia.</p>
+                <p class="card-label" data-i18n="hero.cardLabel">foco atual</p>
+                <h2 data-i18n="hero.cardTitle">Frontend + fundamentos</h2>
+                <p data-i18n="hero.cardText">Estudo consistente, projetos práticos e evolução para a primeira oportunidade em tecnologia.</p>
               </div>
               <div class="skill-grid">
                 <span>HTML</span>
@@ -82,8 +94,8 @@
                 <span>SQL</span>
               </div>
               <div class="goal-card">
-                <p>Objetivo</p>
-                <strong>Estágio ou vaga júnior</strong>
+                <p data-i18n="hero.goalLabel">Objetivo</p>
+                <strong data-i18n="hero.goalText">Estágio ou vaga júnior</strong>
               </div>
             </div>
           </div>
@@ -93,9 +105,9 @@
       <section class="section about-section" id="sobre">
         <div class="container two-columns">
           <div class="section-heading reveal">
-            <p class="eyebrow">Sobre mim</p>
-            <h2>Uma transição de carreira construída com consistência.</h2>
-            <p>
+            <p class="eyebrow" data-i18n="about.eyebrow">Sobre mim</p>
+            <h2 data-i18n="about.title">Uma transição de carreira construída com consistência.</h2>
+            <p data-i18n="about.description">
               Atuo como auxiliar de produção e estou direcionando minha energia para tecnologia,
               unindo disciplina de trabalho, estudos formais e prática constante em desenvolvimento.
             </p>
@@ -103,8 +115,8 @@
 
           <div class="stack">
             <article class="info-card reveal">
-              <h3>Minha trajetória</h3>
-              <p>
+              <h3 data-i18n="about.pathTitle">Minha trajetória</h3>
+              <p data-i18n="about.pathText">
                 Sou estudante de Ciência da Computação na UNIFAVIP Wyden e venho fortalecendo
                 minha base técnica com estudos contínuos na Rocketseat, passando por fundamentos
                 web, trilha full stack e inglês para devs.
@@ -112,8 +124,8 @@
             </article>
 
             <article class="info-card reveal">
-              <h3>Transição para tecnologia</h3>
-              <p>
+              <h3 data-i18n="about.transitionTitle">Transição para tecnologia</h3>
+              <p data-i18n="about.transitionText">
                 Minha experiência atual reforça responsabilidade, rotina e colaboração. Agora,
                 aplico essa maturidade no desenvolvimento de projetos, na prática com código e
                 na construção de um portfólio preparado para recrutadores.
@@ -121,8 +133,8 @@
             </article>
 
             <article class="info-card reveal">
-              <h3>Objetivos na área</h3>
-              <p>
+              <h3 data-i18n="about.goalsTitle">Objetivos na área</h3>
+              <p data-i18n="about.goalsText">
                 Busco minha primeira oportunidade como estagiário ou desenvolvedor júnior, com
                 foco em aprender com times experientes, entregar valor em projetos reais e evoluir
                 até atuar em oportunidades internacionais.
@@ -135,9 +147,9 @@
       <section class="section section-white" id="tecnologias">
         <div class="container">
           <div class="section-heading centered reveal">
-            <p class="eyebrow">Tecnologias</p>
-            <h2>Ferramentas que estou consolidando na prática.</h2>
-            <p>
+            <p class="eyebrow" data-i18n="tech.eyebrow">Tecnologias</p>
+            <h2 data-i18n="tech.title">Ferramentas que estou consolidando na prática.</h2>
+            <p data-i18n="tech.description">
               Uma base voltada para desenvolvimento web moderno, versionamento, backend inicial
               e manipulação de dados.
             </p>
@@ -147,42 +159,42 @@
             <article class="tech-card reveal">
               <span>HT</span>
               <h3>HTML</h3>
-              <p>Estrutura semântica e acessível para interfaces web.</p>
+              <p data-i18n="tech.html">Estrutura semântica e acessível para interfaces web.</p>
             </article>
             <article class="tech-card reveal">
               <span>CS</span>
               <h3>CSS</h3>
-              <p>Layouts responsivos, animações e organização visual.</p>
+              <p data-i18n="tech.css">Layouts responsivos, animações e organização visual.</p>
             </article>
             <article class="tech-card reveal">
               <span>JS</span>
               <h3>JavaScript</h3>
-              <p>Lógica, interatividade e fundamentos da web moderna.</p>
+              <p data-i18n="tech.javascript">Lógica, interatividade e fundamentos da web moderna.</p>
             </article>
             <article class="tech-card reveal">
               <span>RE</span>
               <h3>React</h3>
-              <p>Componentes reutilizáveis e construção de interfaces.</p>
+              <p data-i18n="tech.react">Componentes reutilizáveis e construção de interfaces.</p>
             </article>
             <article class="tech-card reveal">
               <span>NO</span>
               <h3>Node.js</h3>
-              <p>Base para APIs, automações e desenvolvimento backend.</p>
+              <p data-i18n="tech.node">Base para APIs, automações e desenvolvimento backend.</p>
             </article>
             <article class="tech-card reveal">
               <span>GI</span>
               <h3>Git</h3>
-              <p>Controle de versão e fluxo de trabalho profissional.</p>
+              <p data-i18n="tech.git">Controle de versão e fluxo de trabalho profissional.</p>
             </article>
             <article class="tech-card reveal">
               <span>GH</span>
               <h3>GitHub</h3>
-              <p>Hospedagem de projetos, colaboração e portfólio técnico.</p>
+              <p data-i18n="tech.github">Hospedagem de projetos, colaboração e portfólio técnico.</p>
             </article>
             <article class="tech-card reveal">
               <span>SQ</span>
               <h3>SQL</h3>
-              <p>Modelagem, consultas e manipulação de dados relacionais.</p>
+              <p data-i18n="tech.sql">Modelagem, consultas e manipulação de dados relacionais.</p>
             </article>
           </div>
         </div>
@@ -191,9 +203,9 @@
       <section class="section" id="projetos">
         <div class="container">
           <div class="section-heading reveal">
-            <p class="eyebrow">Projetos</p>
-            <h2>Estrutura pronta para apresentar trabalhos reais.</h2>
-            <p>
+            <p class="eyebrow" data-i18n="projects.eyebrow">Projetos</p>
+            <h2 data-i18n="projects.title">Estrutura pronta para apresentar trabalhos reais.</h2>
+            <p data-i18n="projects.description">
               Os cards abaixo estão preparados para receber demos, repositórios e imagens dos
               projetos conforme o portfólio evoluir.
             </p>
@@ -201,10 +213,10 @@
 
           <div class="projects-grid">
             <article class="project-card reveal">
-              <img src="./public/projects/task-manager.svg" alt="Prévia visual do projeto Sistema de Tarefas" />
+              <img src="./public/projects/task-manager.svg" alt="Prévia visual do projeto Sistema de Tarefas" data-i18n-alt="projects.taskAlt" />
               <div class="project-content">
-                <h3>Sistema de Tarefas</h3>
-                <p>
+                <h3 data-i18n="projects.taskTitle">Sistema de Tarefas</h3>
+                <p data-i18n="projects.taskText">
                   Aplicação para organizar atividades, acompanhar status e manter uma rotina de
                   estudos mais produtiva.
                 </p>
@@ -215,16 +227,16 @@
                 </div>
                 <div class="project-actions">
                   <a class="button button-small button-dark" href="#">Demo</a>
-                  <a class="button button-small button-light" href="#">Código</a>
+                  <a class="button button-small button-light" href="#" data-i18n="projects.codeButton">Código</a>
                 </div>
               </div>
             </article>
 
             <article class="project-card reveal">
-              <img src="./public/projects/finance-control.svg" alt="Prévia visual do projeto Controle Financeiro" />
+              <img src="./public/projects/finance-control.svg" alt="Prévia visual do projeto Controle Financeiro" data-i18n-alt="projects.financeAlt" />
               <div class="project-content">
-                <h3>Controle Financeiro</h3>
-                <p>
+                <h3 data-i18n="projects.financeTitle">Controle Financeiro</h3>
+                <p data-i18n="projects.financeText">
                   Dashboard para registrar entradas e saídas, visualizar saldo e acompanhar
                   categorias de despesas.
                 </p>
@@ -235,16 +247,16 @@
                 </div>
                 <div class="project-actions">
                   <a class="button button-small button-dark" href="#">Demo</a>
-                  <a class="button button-small button-light" href="#">Código</a>
+                  <a class="button button-small button-light" href="#" data-i18n="projects.codeButton">Código</a>
                 </div>
               </div>
             </article>
 
             <article class="project-card reveal">
-              <img src="./public/projects/personal-portfolio.svg" alt="Prévia visual do projeto Portfólio Pessoal" />
+              <img src="./public/projects/personal-portfolio.svg" alt="Prévia visual do projeto Portfólio Pessoal" data-i18n-alt="projects.portfolioAlt" />
               <div class="project-content">
-                <h3>Portfólio Pessoal</h3>
-                <p>
+                <h3 data-i18n="projects.portfolioTitle">Portfólio Pessoal</h3>
+                <p data-i18n="projects.portfolioText">
                   Site responsivo para apresentar trajetória, tecnologias, projetos e canais de
                   contato profissional.
                 </p>
@@ -255,7 +267,7 @@
                 </div>
                 <div class="project-actions">
                   <a class="button button-small button-dark" href="#">Demo</a>
-                  <a class="button button-small button-light" href="#">Código</a>
+                  <a class="button button-small button-light" href="#" data-i18n="projects.codeButton">Código</a>
                 </div>
               </div>
             </article>
@@ -266,9 +278,9 @@
       <section class="section section-white" id="formacao">
         <div class="container two-columns">
           <div class="section-heading reveal">
-            <p class="eyebrow">Formação</p>
-            <h2>Base acadêmica e prática guiando a evolução.</h2>
-            <p>
+            <p class="eyebrow" data-i18n="education.eyebrow">Formação</p>
+            <h2 data-i18n="education.title">Base acadêmica e prática guiando a evolução.</h2>
+            <p data-i18n="education.description">
               A combinação entre universidade, cursos práticos e projetos pessoais sustenta
               minha preparação para atuar em times de desenvolvimento.
             </p>
@@ -277,17 +289,17 @@
           <div class="stack">
             <article class="info-card muted-card reveal">
               <p class="card-label">UNIFAVIP Wyden</p>
-              <h3>Ciência da Computação</h3>
-              <p>
+              <h3 data-i18n="education.degreeTitle">Ciência da Computação</h3>
+              <p data-i18n="education.degreeText">
                 Graduação focada em fundamentos da computação, lógica, programação, banco de
                 dados e engenharia de software.
               </p>
             </article>
 
             <article class="info-card muted-card reveal">
-              <p class="card-label">Discover, Full Stack e Inglês para Devs</p>
-              <h3>Trilhas Rocketseat</h3>
-              <p>
+              <p class="card-label" data-i18n="education.rocketseatLabel">Discover, Full Stack e Inglês para Devs</p>
+              <h3 data-i18n="education.rocketseatTitle">Trilhas Rocketseat</h3>
+              <p data-i18n="education.rocketseatText">
                 Estudos práticos em desenvolvimento web, base full stack, boas práticas e
                 comunicação em inglês para tecnologia.
               </p>
@@ -299,12 +311,12 @@
       <section class="goals-section" id="objetivos">
         <div class="container goals-grid">
           <div class="section-heading reveal">
-            <p class="eyebrow">Objetivos profissionais</p>
-            <h2>Pronto para aprender, contribuir e crescer na prática.</h2>
+            <p class="eyebrow" data-i18n="goals.eyebrow">Objetivos profissionais</p>
+            <h2 data-i18n="goals.title">Pronto para aprender, contribuir e crescer na prática.</h2>
           </div>
 
           <div class="goals-card reveal">
-            <p>
+            <p data-i18n="goals.text">
               Meu foco é conquistar uma oportunidade como estagiário ou desenvolvedor júnior,
               participar de projetos reais, receber feedback de profissionais experientes e evoluir
               tecnicamente com consistência. A longo prazo, quero desenvolver uma carreira sólida
@@ -317,9 +329,9 @@
       <section class="section section-white contact-section" id="contato">
         <div class="container two-columns">
           <div class="section-heading reveal">
-            <p class="eyebrow">Contato</p>
-            <h2>Vamos conversar sobre oportunidades.</h2>
-            <p>
+            <p class="eyebrow" data-i18n="contact.eyebrow">Contato</p>
+            <h2 data-i18n="contact.title">Vamos conversar sobre oportunidades.</h2>
+            <p data-i18n="contact.description">
               Estou aberto a estágios, vagas júnior e conexões com pessoas da área de tecnologia.
             </p>
           </div>
@@ -344,7 +356,7 @@
 
     <footer class="site-footer">
       <div class="container footer-content">
-        <p>Desenvolvido com HTML, CSS e JavaScript.</p>
+        <p data-i18n="footer.text">Desenvolvido com HTML, CSS e JavaScript.</p>
       </div>
     </footer>
 
